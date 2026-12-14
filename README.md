@@ -1,8 +1,9 @@
 # Bathroom Mirror Note
 
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![Python 3](https://img.shields.io/badge/python-3-blue)
-![make.fun entry](https://img.shields.io/badge/make.fun-entry-purple)
+[![make.fun](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31.svg)](https://make.fun/competitions/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/Saripudin7/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/rank.svg)](https://make.fun/competitions/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/Saripudin7/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/reward.svg)](https://make.fun/competitions/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+
 
 A tiny program that writes one short, funny, warm note you'd stick on a
 bathroom mirror for your partner to find in the morning, to
